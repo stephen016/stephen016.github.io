@@ -1,7 +1,7 @@
 <ul class="news-list" aria-label="Recent news">
   {% for item in site.data.news %}
   <li class="news-item">
-    <time class="news-year" datetime="{{ item.year }}">{{ item.year }}</time>
+    <time class="news-date" datetime="{{ item.date }}">{{ item.date | date: "%b %Y" }}</time>
     <div class="news-body">
       {{ item.text | markdownify }}
     </div>
