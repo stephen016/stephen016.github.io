@@ -1,7 +1,12 @@
 ---
 title: "Provenance Tracing for World Models: Was this Agent Trained in my World Model?"
 collection: publications
-display_order: 3.5
+display_order: -1
+header:
+  teaser: publications/world-model-provenance.png
+  teaser_width: 1800
+  teaser_height: 880
+  teaser_alt: "Watermarking a world model and tracing the mark through an agent’s actions."
 permalink: /publication/WorldModelProvenance/
 authors: 'Bihe Zhao, <b>Xun Wang</b>, Franziska Boenisch, Adam Dziedzic'
 excerpt: 'Provenance tracing for agents trained in world models.'
