@@ -10,7 +10,7 @@ redirect_from:
 
 ## About me
 
-I am a third-year Ph.D. student in Computer Science at the [Technical University of Munich (TUM)](https://www.tum.de/en/) and [CISPA Helmholtz Center for Information Security](https://cispa.de/), supervised by [Prof. Michael Backes](https://michaelbackes.eu/group.html). I work daily with [Prof. Dr. Franziska Boenisch](https://franziska-boenisch.de/) and [Dr. Adam Dziedzic](https://adam-dziedzic.com/) at [SprintML Lab](https://sprintml.com/).
+I am a third-year Ph.D. student in Computer Science at the [Technical University of Munich (TUM)](https://www.tum.de/en/) and [CISPA Helmholtz Center for Information Security](https://cispa.de/), supervised by [Prof. Dr. Michael Backes](https://michaelbackes.eu/group.html). I work daily with [Prof. Dr. Franziska Boenisch](https://franziska-boenisch.de/) and [Dr. Adam Dziedzic](https://adam-dziedzic.com/) at [SprintML Lab](https://sprintml.com/).
 
 My research focuses on trustworthy and efficient machine learning, including privacy-preserving model adaptation and post-training, model provenance and ownership, and trustworthy world models. I study what foundation models reveal about private data and how to trace the origins of models and agents.
 

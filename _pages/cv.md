@@ -19,7 +19,7 @@ Contact: [xun.wang@cispa.de](mailto:xun.wang@cispa.de) · [xun.wang@tum.de](mail
 ## Education
 
 - **Ph.D. in Computer Science**, Technical University of Munich & CISPA, Nov 2023–present (expected 2027)
-  - Advisor: Michael Backes
+  - Advisor: Prof. Dr. Michael Backes
 - **M.Sc. in Robotics, Cognition, Intelligence**, Technical University of Munich, Oct 2020–Aug 2023
   - Graduated with High Distinction
   - Thesis: Architecture-Agnostic Neural Network Pruning
