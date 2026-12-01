@@ -1,7 +1,11 @@
 # Latest updates first. Only years are shown: exact announcement dates are not recorded.
 - year: 2026
+  text: 'Our paper "Provenance Tracing for World Models: Was this Agent Trained in my World Model?" was accepted to **AAAI 2027**.'
+- year: 2026
   text: 'Our paper "Auditing Privacy Leakage in Tabular Foundation Model Embeddings" was accepted to **NeurIPS 2026**.'
 - year: 2026
   text: 'Our paper "AgentProv: Auditing Agentic LLM API Providers via Tool-use Policy Probes" was accepted to **EMNLP 2026**.'
 - year: 2026
   text: '"Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models" was accepted to **ICLR 2026** as an **oral presentation**.'
+- year: 2025
+  text: 'Our paper "Efficient and Privacy-Preserving Soft Prompt Transfer for LLMs" was accepted to **ICML 2025**.'
