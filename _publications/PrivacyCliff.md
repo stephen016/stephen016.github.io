@@ -9,6 +9,7 @@ header:
   teaser_height: 2333
 permalink: /publication/PrivacyCliff/
 pageurl: /PrivacyCliff.html
+paperurl: 'https://arxiv.org/pdf/2612.09163'
 authors: '<b>Xun Wang</b>, Adam Dziedzic, Michael Backes, Franziska Boenisch'
 excerpt: 'Cascade Probing audits sensitive-attribute leakage from tabular foundation-model embeddings and reveals a privacy cliff when additional attributes are known.'
 # Record-added date; the public display uses only the confirmed conference year.
