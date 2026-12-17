@@ -8,6 +8,7 @@ header:
   teaser_height: 880
   teaser_alt: "Watermarking a world model and tracing the mark through an agent’s actions."
 permalink: /publication/WorldModelProvenance/
+paperurl: 'https://arxiv.org/abs/2612.22953'
 authors: 'Bihe Zhao, <b>Xun Wang</b>, Franziska Boenisch, Adam Dziedzic'
 excerpt: 'Provenance tracing for agents trained in world models.'
 # Record-added date, not a publication or acceptance date.
